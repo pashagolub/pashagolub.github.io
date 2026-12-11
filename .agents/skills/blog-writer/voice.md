@@ -71,6 +71,7 @@ Direct, first person, and he commits to an answer.
   - Slavic-flavored verb patterns: "Consider to remove leftovers", "aiming our own targets", "let's dig it", "Query first chewed to by lexer"
   - idioms bent slightly: "shoot them up", "Good-written", "for a moment" (meaning "currently")
 - `UPD:` for updates inside a post.
+- Em-dashes are his: "First, I see it as an entry into the world of PostgreSQL — the area where one follows the heartbeat of the community." Use them freely; a spaced hyphen (" - ") works the same way: "Planet PostgreSQL is not a place for gateway pages - also known as doorway pages."
 
 ## Code and explanation
 

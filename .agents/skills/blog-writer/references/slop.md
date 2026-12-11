@@ -2,7 +2,7 @@
 
 Adapted from [theclaymethod/unslop](https://github.com/theclaymethod/unslop/blob/0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a/references/taboo-phrases.md) by claytonkim (declared MIT), trimmed to what shows up in blog posts.
 
-Pavlo's own habits win over this list. Anything quoted in [`../voice.md`](../voice.md) is fine, e.g. the `Truly yours,` sign-off, "Let's check:", "To be honest", a `Conclusion` heading, emojis, short exclamations like "Oops." or "Neat!", and question headings.
+Pavlo's own habits win over this list. Anything quoted in [`../voice.md`](../voice.md) is fine, e.g. the `Truly yours,` sign-off, "Let's check:", "To be honest", a `Conclusion` heading, emojis, short exclamations like "Oops." or "Neat!", question headings, and em-dashes.
 
 ## Phrases
 
@@ -34,7 +34,6 @@ Pavlo's own habits win over this list. Anything quoted in [`../voice.md`](../voi
 
 ## Punctuation and formatting
 
-- Em-dashes: default to none. Never two in one paragraph, never before a reveal.
 - Colon reveals: "The answer: X." / "The bottom line: X."
 - Bold: at most one or two per section, never on every key term.
 - No Title Case In Body Text.
